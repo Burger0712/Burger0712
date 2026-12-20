@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Hanlin Zheng 👋
 
-<!--
-**Burger0712/Burger0712** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am currently pursuing an MSc in Intelligent Robotics Engineering
+at The Hong Kong Polytechnic University (PolyU).
 
-Here are some ideas to get you started:
+I hold a bachelor's degree in Automation from South China
+Agricultural University and have nearly two years of experience
+in firmware development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My research interests lie in robotic perception, computer vision
+and robotic manipulation.
+
+## Research Interests
+
+- Robot Perception
+- 3D Computer Vision
+- Active Perception
+- Robotic Manipulation
+- Vision-Language Models
+
+## Technical Background
+
+- **Programming:** C, C++, Python
+- **Robotics:** ROS1, FANUC Industrial Robots
+- **Computer Vision:** OpenCV, PyTorch, CLIP, SigLIP
+- **Engineering:** Embedded Systems, Firmware Development
+- **Tools:** MATLAB, Git
+
+## Education
+
+**The Hong Kong Polytechnic University**
+
+MSc in Intelligent Robotics Engineering
+
+**South China Agricultural University**
+
+BEng in Automation
